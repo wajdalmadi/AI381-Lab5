@@ -6,7 +6,7 @@ metadata:
   labels:
     app: churn-api
 spec:
-  replicas: 2
+  replicas: 99
   selector:
     matchLabels:
       app: churn-api
