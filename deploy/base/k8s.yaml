@@ -6,7 +6,7 @@ metadata:
   labels:
     app: churn-api
 spec:
-  replicas: 99
+  replicas: 2
   selector:
     matchLabels:
       app: churn-api
@@ -20,7 +20,7 @@ spec:
         runAsUser: 10001
       containers:
         - name: churn-api
-          image: churn-api:lab5
+          image: churn-api:bad-rollout
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8000
